@@ -105,7 +105,7 @@ body {
 }
 
 /* Móvil: todo en una columna */
-.hero-contenedor {
+.hero-container {
   display: flex;
   flex-direction: column;
   gap: 32px;
@@ -128,6 +128,7 @@ body {
 .hero-titulo {
   font-size: 34px;
   line-height: 1.1;
+  font-weight: 400;
 }
 
 .hero-descripcion {
@@ -169,6 +170,7 @@ body {
 
 .hero-media {
   width: 100%;
+  min-width: 0;
 }
 
 .hero-img {
@@ -184,7 +186,7 @@ body {
     padding: 72px 32px;
   }
 
-  .hero-contenedor {
+  .hero-container {
     flex-direction: row;
     align-items: center;
     justify-content: space-between;
