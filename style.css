@@ -6,6 +6,7 @@
   box-sizing: border-box;
   font-family: sans-serif;
 }
+
 .site-header {
   display: flex;
   align-items: center;
@@ -90,94 +91,87 @@
     height 36px;
   }
 
-  .hero {
+  body {
   background-color: #000000;
   color: #ffffff;
-  padding: 56px 24px;
+  font-family: sans-serif;
 }
 
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
 
-.hero-container {
-  max-width: 960px;
-  margin: 0 auto;
+.hero {
+  background-color: #000000;
+  color: #ffffff;
+  padding: 48px 20px;
+}
+
+/* Móvil: todo en una columna */
+.hero-contenedor {
   display: flex;
   flex-direction: column;
   gap: 32px;
+  max-width: 1280px;
+  margin: 0 auto;
 }
 
-
-.hero-texto {
+.hero-contenido {
   display: flex;
   flex-direction: column;
-  align-items: center;
-  text-align: center;
+  align-items: flex-start;
   gap: 18px;
 }
 
 .hero-eyebrow {
-  align-self: flex-start;
-  font-size: 15px;
-  color: #e5e7eb;
+  font-size: 14px;
+  color: #d4d4d8;
 }
 
 .hero-titulo {
-  align-self: flex-start;
-  text-align: left;
-  font-size: 44px;
+  font-size: 34px;
   line-height: 1.1;
-  font-weight: 600;
 }
 
-.hero-bajada {
-  align-self: flex-start;
-  text-align: left;
-  font-size: 18px;
+.hero-descripcion {
+  font-size: 17px;
   line-height: 1.5;
-  color: #d1d5db;
-  max-width: 680px;
+  color: #e4e4e7;
 }
 
-
+/* Móvil: botones apilados */
 .hero-acciones {
   display: flex;
   flex-direction: column;
-  align-items: center;
-  gap: 14px;
-  margin-top: 8px;
+  gap: 12px;
   width: 100%;
+  margin-top: 6px;
 }
 
-
-.hero-btn {
+.btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 8px;
-  padding: 14px 24px;
+  padding: 13px 22px;
   border-radius: 999px;
   text-decoration: none;
-  font-size: 15px;
-  font-weight: 500;
-  transition: 200ms ease;
+  font-weight: 600;
+  text-align: center;
 }
 
-
-.hero-btn-primario {
+.btn--primario {
   background-color: #ffffff;
   color: #000000;
 }
 
-.hero-btn-secundario {
+.btn--secundario {
   background-color: #18181b;
   color: #ffffff;
   border: 1px solid #27272a;
 }
 
-.hero-btn:hover {
-  transform: scale(1.03);
-}
-
-
 .hero-media {
   width: 100%;
 }
@@ -186,38 +180,38 @@
   display: block;
   width: 100%;
   height: auto;
-  border-radius: 12px;
+  border-radius: 14px;
 }
 
-.hero-media {
-  width: 100%;
-}
-
-.hero-img {
-  display: block;
-  width: 100%;
-  height: auto;
-  border-radius: 12px;
-}
-
-@media (max-width: 767px) {
-  .hero-acciones {
-    flex-direction: column;
+/* Escritorio: 2 columnas (texto izquierda, imagen derecha) */
+@media (min-width: 900px) {
+  .hero {
+    padding: 72px 32px;
   }
-}
 
-@media (min-width: 768px) {
-  .hero-acciones {
+  .hero-contenedor {
     flex-direction: row;
-    justify-content: flex-start;
+    align-items: center;
+    justify-content: space-between;
+    gap: 48px;
   }
-}
 
-@media (min-width: 2000px) {
-  .hero-container {
-    max-width: 1560px;
+  .hero-contenido {
+    flex: 1 1 45%;
+    max-width: 560px;
+  }
+
+  .hero-media {
+    flex: 1 1 55%;
   }
 
   .hero-titulo {
-    font-size: 54px;}
+    font-size: 48px;
+  }
+
+  .hero-acciones {
+    flex-direction: row;
+    flex-wrap: wrap;
+    width: auto;
+  }
 }
